@@ -8,10 +8,10 @@ The project investigates finite difference methods for solving the equation. Mor
 
 | File | Description |
 |---|---|
-| `DOcall_exact.m` | Computes the exact solution of the down-and-out call option problem. |
-| `DOcall_numer.m` | Computes the numerical solution using finite difference methods. |
-| `main.m` | Runs the numerical experiments and generates the results presented in the paper. |
-| `verslag_full.pdf` | Complete report, including the theoretical derivations and numerical analysis. |
+| [`DOcall_exact.m`](DOcall_exact.m) | Computes the exact solution of the down-and-out call option problem. |
+| [`DOcall_numer.m`](DOcall_numer.m) | Computes the numerical solution using finite difference methods. |
+| [`main.m`](main.m) | Runs the numerical experiments and generates the results presented in the paper. |
+| [`paper.pdf`](paper.pdf) | Complete report, including the theoretical derivations and numerical analysis. |
 
 ## Requirements
 
@@ -30,7 +30,7 @@ The numerical implementation and experiments are contained in the MATLAB files l
 
 ## Report
 
-The complete report is available in [`verslag_full.pdf`](verslag_full.pdf).
+The complete report is available in [`paper.pdf`](paper.pdf).
 
 The report includes:
 - Mathematical formulation of the Black–Scholes problem.
