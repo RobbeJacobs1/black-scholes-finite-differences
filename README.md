@@ -30,7 +30,7 @@ The numerical implementation and experiments are contained in the MATLAB files l
 
 ## Report
 
-The complete report is available in [`paper.pdf`](paper.pdf).
+The complete report is available in [`paper.pdf`](paper.pdf) (in dutch).
 
 The report includes:
 - Mathematical formulation of the Black–Scholes problem.
